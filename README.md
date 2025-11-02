@@ -1,12 +1,12 @@
-<img width="1782" height="3366" alt="image" src="https://github.com/user-attachments/assets/1e7bf7e4-0597-4871-8e71-5721b6e299ac" /># ElectricalDistributionSim
+# ElectricalDistributionSim
 A complete design and implementation guide to simulate an electrical distribution network in CODESYS: an 11 kV incoming substation, step-down transformer to 440 V (three-phase commercial) and 240 V (single-phase residential) feeders, breakers, loads, protection logic and HMI/visualization. For education, testing and validation of automation logic.
 
-
+# Single Line Diagram
 [11kV Source] --(HV CB)--> [Transformer 11kV/0.44kV] --> [LV Bus]
 |--> Feeder A (Commercial, 440V 3ph via CB)
 |--> Feeder B (Residential, 240V single-phase via CB + single-phase transformer/droppers)
 
-
+# Test Scenario
 | **Test** | **Action** | **Expected Behaviour** | **Variable to Monitor** |
 |-----------|-------------|------------------------|--------------------------|
 | Normal operation | Close HV CB and both LV feeders | LV voltage ~440 V; loads consume power |  |
